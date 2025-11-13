@@ -1,0 +1,16 @@
+ numpy
+ pandas
+ matplotlib
+ tensorflow
+ keras
+ h5py
+ protobuf
+ sklearn==0.0
+ seaborn
+
+ # python 3.10.0
+
+
+
+
+ 
